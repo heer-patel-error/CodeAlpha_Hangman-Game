@@ -1,0 +1,15 @@
+# theme.py
+
+BG_COLOR = "#1E1E1E"
+FRAME_COLOR = "#252526"
+TEXT_COLOR = "#FFFFFF"
+
+BUTTON_COLOR = "#007ACC"
+BUTTON_HOVER = "#005F99"
+
+SUCCESS_COLOR = "#28A745"
+ERROR_COLOR = "#DC3545"
+
+FONT_TITLE = ("Segoe UI", 22, "bold")
+FONT_NORMAL = ("Segoe UI", 12)
+FONT_BUTTON = ("Segoe UI", 11, "bold")
